@@ -6,6 +6,7 @@ meeting 1 - **01/11/2018**
 * export to PDF
 * History
 * Bookmarks
+* Search
 
 meeting 2 - **07/11/2018**
 ~ Ήταν παρόντες όλοι ~
