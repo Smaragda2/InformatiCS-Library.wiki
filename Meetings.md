@@ -17,3 +17,7 @@ meeting 3 - **15/11/2018**
 ~ Ήταν παρόντες όλοι ~
 Ολοκληρώσαμε την ανάλυση απαιτήσεων.
 Αποφασίσαμε ότι το project θα γίνει σε sprints.
+
+meeting 4 - **17/11/2018**
+~ Ήταν παρόντες όλοι ~
+[Planning Poker](https://play.planningpoker.com/play/game/FgjMtubJBiKfqAnh3MsehkgTsPKO03dc)
