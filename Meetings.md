@@ -22,4 +22,4 @@ meeting 4 - **17/11/2018**
 ~ Ήταν παρόντες όλοι ~
 [Planning Poker](https://play.planningpoker.com/play/game/FgjMtubJBiKfqAnh3MsehkgTsPKO03dc)
 
-meeting 5 - hello
+meeting 5 - First try!
