@@ -21,3 +21,5 @@ meeting 3 - **15/11/2018**
 meeting 4 - **17/11/2018**
 ~ Ήταν παρόντες όλοι ~
 [Planning Poker](https://play.planningpoker.com/play/game/FgjMtubJBiKfqAnh3MsehkgTsPKO03dc)
+
+meeting 5 -
