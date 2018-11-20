@@ -24,4 +24,6 @@ meeting 4 - **17/11/2018**
 
 meeting 5 - **19/11/2018**
 ~ Ήταν παρόντες όλοι ~
-Συζήτηση και δημιουργία του πρώτου sprint
+[Wiegers Planning Poker](https://docs.google.com/spreadsheets/d/1oLTdqFSrH-1kjwW2OflcwlT7kVAMm93Xvl8HELdCOtY/edit?usp=sharing), 
+Συζήτηση και δημιουργία του πρώτου sprint.
+**Το Sprint θα έχει διάρκεια μια εβδομάδα, ξεκινώντας την Τρίτη 20/11/2018 10:00 π.μ. και λήξη 27/11/2018 11:00 μ.μ.**
