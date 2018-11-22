@@ -4,3 +4,4 @@ Welcome to the InformatiCS-Library wiki!
 * In **Sprint** Page is the Requirement that the team will complete in every sprint. If you want to see who have every sub-task you have to go to the **Requirement Page**.
 * In **Team** Page you will find the members of the team and the Role that each one have in this Project.
 * In **Documentation** Page are the links or the information of the Documentation task.
+* In **Category Creation** you'll find the API Research that contains also print screens of the API testing app 
