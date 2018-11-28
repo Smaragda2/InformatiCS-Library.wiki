@@ -2,4 +2,5 @@
 2. [Sequence Diagram](https://drive.google.com/drive/folders/1XRAug-JzA3Qi5hvTy_Ukc3CZN6_u9wkV?usp=sharing)
 3. [Use Case Diagram](https://drive.google.com/drive/folders/1x9FabBT5gaL8EW6TQSqfofg7X1gSQ4-Y?usp=sharing)
 4. [Gant Diagram -1st Sprint](https://www.dropbox.com/s/yst237i0234bnih/sprint1.jpg?dl=0)
-5. [Απλο UI](https://drive.google.com/open?id=19D36PAMp3O_kv5AnE73514T2KegXG9ZK)
+5.[Class Diagram](https://www.dropbox.com/s/ihfhvkl2po6iaj3/FINAL_CLASS_DIAGRAM.png?dl=0&fbclid=IwAR0ncZi9sq4aBu92LSWe84F1l1EJCtdGbqT9hgRjj02U70nqWQ4B-78TrGQ)
+6. [Απλο UI](https://drive.google.com/open?id=19D36PAMp3O_kv5AnE73514T2KegXG9ZK)
