@@ -3,4 +3,4 @@
 3. [Use Case Diagram](https://drive.google.com/drive/folders/1x9FabBT5gaL8EW6TQSqfofg7X1gSQ4-Y?usp=sharing)
 4. [Gantt Diagram -1st Sprint](https://www.dropbox.com/s/yst237i0234bnih/sprint1.jpg?dl=0)
 5. [Class Diagram](https://www.dropbox.com/s/ihfhvkl2po6iaj3/FINAL_CLASS_DIAGRAM.png?dl=0&fbclid=IwAR0ncZi9sq4aBu92LSWe84F1l1EJCtdGbqT9hgRjj02U70nqWQ4B-78TrGQ)
-6. [Gantt Diagram - 2st Sprint](https://drive.google.com/file/d/1iTQNsm3mLnqBHJR3tEvDUQjpt0gYVBq3/view?usp=sharing)
+6. [Gantt Diagram - 2nd Sprint](https://drive.google.com/file/d/1iTQNsm3mLnqBHJR3tEvDUQjpt0gYVBq3/view?usp=sharing)
