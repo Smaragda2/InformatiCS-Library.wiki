@@ -6,3 +6,4 @@ Welcome to the InformatiCS-Library wiki!
 * In the **Documentation** section are the links for the information of the Documentation task.
 * In the **Category Creation** section you'll find the API Research that also contains print screens of the API testing app.
 * In the **Prototypes** section are the links for each prototype of the Requirements.
+* In the **API Research** section you will find the report of the Research and some Files of the testing App.
