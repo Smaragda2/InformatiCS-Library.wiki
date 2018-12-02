@@ -5,4 +5,4 @@ Welcome to the InformatiCS-Library wiki!
 * In the **Team** section you will find information about the members of the team and the Role that each one has on this Project.
 * In the **Documentation** section are the links for the information of the Documentation task.
 * In the **Prototypes** section are the links for each prototype of the Requirements.
-* In the **API Research** section you will find the report of the Research and some Files of the testing App.
+* In the **API Research** section you will find the report of the Research and files of the testing App.
