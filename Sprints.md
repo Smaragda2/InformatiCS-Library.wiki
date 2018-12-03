@@ -1,7 +1,8 @@
-1st Sprint
+* 1st Sprint
  1. Documentation
  2. Category creation
-2ns Sprint
+
+* 2nd Sprint
  1. Documentation - GANTT
  2. Category creation - get the Media
  3. Prototype
