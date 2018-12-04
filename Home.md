@@ -6,4 +6,4 @@ Welcome to the InformatiCS-Library wiki!
 * In the **Documentation** section are the links for the information of the Documentation task.
 * In the **Prototypes** section are the links for each prototype of the Requirements.
 * In the **API Research** section you will find the report of the Research and files of the testing App.
-* In the **Terms and Conditions Research** is the Research which analyzes what Terms and Conditions is.
+* In the **Terms and Conditions Research** section is the Research which analyzes what Terms and Conditions is.
