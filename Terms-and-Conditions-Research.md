@@ -1,1 +1,2 @@
-here will be the Research by Christos Kardamanidis
+here will be the Research by Christos Kardamanidis!
+https://www.dropbox.com/s/6b4nis15drhdgn6/Terms_and_Conditions_Research.docx?dl=0&fbclid=IwAR3E0xAX0877oYYTeWoPh4whLuyZGF-z0sng70JfNuamWorQQH9KHTzwJ5k
