@@ -4,4 +4,4 @@ Here you can find a detailed report on the API research and testing, as well as 
 
 [API Research repo](https://1drv.ms/f/s!AjOuZrePo-TBhBa2LjXxV4-llj1v)
 
-[Database creation tool](https://github.com/Enkhai/wikiJuice)
+[Source database creation tool](https://github.com/Enkhai/wikiJuice)
