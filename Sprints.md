@@ -1,4 +1,4 @@
-* 1st Sprint
+* 1st Sprint (20 Nov 2018 - 26 Nov 2018)
  1. Documentation
  2. Category creation
 
