@@ -1,2 +1,2 @@
-[Guide](https://drive.google.com/file/d/1kDkYjddygoOsNX5DXvuYdV-xc5wc7sJy/view?usp=sharing)
-[Μεγάλα Αρχεία Παράδοσης](https://drive.google.com/drive/folders/1E30kguLQHqER6rWNIwCruxWBT5PY6iBd?usp=sharing)
+* [Guide](https://drive.google.com/file/d/1kDkYjddygoOsNX5DXvuYdV-xc5wc7sJy/view?usp=sharing)
+* [Μεγάλα Αρχεία Παράδοσης](https://drive.google.com/drive/folders/1E30kguLQHqER6rWNIwCruxWBT5PY6iBd?usp=sharing)
