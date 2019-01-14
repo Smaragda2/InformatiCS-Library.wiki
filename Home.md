@@ -1,3 +1,7 @@
+[Αναφορά απολογισμού - παράδοση project](https://docs.google.com/document/d/1TmMspTaeHUNRibfRR6jW5mgTg8M4WrGY9ut_o7v-tlk/edit?fbclid=IwAR1L888pbtzy3bOiq6UxnEZUTHb0v-vDqRB__fNGg5EWIUJkJ9jNIVilNRk)
+
+----------------------------------------------------------------------------------------------------
+
 Welcome to the InformatiCS-Library wiki!
 * In the **Meeting** section you can find a short description of the discussion that we have in every meeting.
 * In the **Requirements** section you will find a link to the online excel spreadsheets with information on the project's Requirements.
