@@ -15,3 +15,4 @@ Welcome to the InformatiCS-Library wiki!
 * In the **Terms and Conditions Research** section is the Research which analyzes what Terms and Conditions is.
 * The **Database generation tool (wikiJuice)** section contains information on the tool we use for retrieving the lemma data and multimedia, the processing of the lemma text and the storing process into the database.
 * In the **Noise Removal Research** section you can find information concerning the research done to remove lemma text noise
+* In the **UI/UX Research** section is the Research which how interface was made.
