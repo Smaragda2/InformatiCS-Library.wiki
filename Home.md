@@ -1,6 +1,7 @@
 * [Αναφορά απολογισμού - παράδοση project](https://docs.google.com/document/d/1TmMspTaeHUNRibfRR6jW5mgTg8M4WrGY9ut_o7v-tlk/edit?fbclid=IwAR1L888pbtzy3bOiq6UxnEZUTHb0v-vDqRB__fNGg5EWIUJkJ9jNIVilNRk)
 * [Μικρή Παρουσίαση](https://drive.google.com/file/d/1ndJ_CC9gJjGLacfPuBiMqcmMzfiu1zHa/view?usp=sharing)
 * [Index folder](https://1drv.ms/u/s!Asv3Lycy4_krgv9fHVyHd-ulGH_hsw)
+* [Βιογραφικά] (https://docs.google.com/document/d/1LypgMHLFpdCvmSEJ_iEwTjWjVuQrKQb4TfK2DNbfCg0/edit?fbclid=IwAR2J_mAc7bHI_X_XVDQ7uIB_DUBIIQdr_F6gv8qQVv_sto-Z7DQYb4DDoiY)
 
 ----------------------------------------------------------------------------------------------------
 
